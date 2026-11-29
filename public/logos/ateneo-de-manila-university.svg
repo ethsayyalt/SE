@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="ADMU crest">
+  <rect width="96" height="96" rx="18" fill="#003A6C"/>
+  <rect x="5" y="5" width="86" height="86" rx="14" fill="none" stroke="#F2C94C" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M40 15 H56 V23 C56 28 48 31 48 31 C48 31 40 28 40 23 Z" fill="none" stroke="#F2C94C" stroke-width="1.8"/>
+  <text x="48" y="64" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="700" font-size="15" letter-spacing="0.03em" fill="#FFFFFF">ADMU</text>
+  <line x1="28" y1="74" x2="68" y2="74" stroke="#F2C94C" stroke-width="2" stroke-linecap="round" stroke-opacity="0.75"/>
+</svg>
